@@ -16,6 +16,9 @@ export default function HomePage() {
       >
         Читать документацию
       </Link>
+      <p className="text-fd-muted-foreground text-sm mt-4">
+        На платформе <a href="https://github.com/fuma-nama/fumadocs" target="_blank" rel="noopener noreferrer" className="underline hover:text-fd-foreground">Fumadocs</a>
+      </p>
     </div>
   );
 }
