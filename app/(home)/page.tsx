@@ -1,16 +1,21 @@
 import Link from 'next/link';
+import { Logo } from '@/components/logo';
 
 export default function HomePage() {
   return (
-    <div className="flex flex-col justify-center text-center flex-1">
-      <h1 className="text-2xl font-bold mb-4">Hello World</h1>
-      <p>
-        You can open{' '}
-        <Link href="/docs" className="font-medium underline">
-          /docs
-        </Link>{' '}
-        and see the documentation.
+    <div className="flex flex-col items-center justify-center text-center flex-1 gap-6 py-20">
+      <Logo size={72} />
+      <h1 className="text-4xl font-bold tracking-tight">SquadWorld</h1>
+      <p className="text-fd-muted-foreground max-w-md text-lg">
+        Ванильный Minecraft-сервер для уютного выживания и созидания.
+        Правила, подключение, моды — всё в одном месте.
       </p>
+      <Link
+        href="/docs"
+        className="fd-button bg-fd-primary text-fd-primary-foreground px-6 py-3 rounded-lg font-medium text-base hover:opacity-90 transition-opacity"
+      >
+        Читать документацию
+      </Link>
     </div>
   );
 }
