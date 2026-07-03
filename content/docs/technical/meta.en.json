@@ -1,0 +1,11 @@
+{
+  "title": "Technical Data",
+  "description": "Useful information about how the server works",
+  "root": true,
+  "icon": "Cpu",
+  "pages": [
+    "index",
+    "tps",
+    "mspt"
+  ]
+}

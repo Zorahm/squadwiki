@@ -1,0 +1,28 @@
+---
+title: Performance
+description: Rules and limits aimed at keeping stable server TPS
+icon: Gauge
+---
+
+The goal is stable TPS without excessive noise and dropped chunks.
+
+## General requirements
+
+- Limit the number of entities and items with hoppers.
+- Turn off mechanisms when you leave or go AFK. Clean up dropped items.
+- Chunk render distance isn't limited by the player — the limit is set by the server: **32 chunks**.
+
+## Forbidden
+
+<Callout type="error" title="Intentional load">
+  Mechanisms that intentionally overload server ticks or entities are forbidden, regardless of their purpose.
+</Callout>
+
+- Mass auto-sorters without delays or limiters.
+- Uncontrolled bridging in the End or Nether that generates huge territories.
+
+## Entity limits
+
+<Callout type="warn" title="Mob and animal farm limit">
+  No more than **1000 entities per chunk**. Exceeding the limit may result in the farm being forcibly reduced or disabled by the administration.
+</Callout>

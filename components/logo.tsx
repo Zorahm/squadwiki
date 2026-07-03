@@ -7,7 +7,7 @@ export function Logo({ size = 20 }: { size?: number }) {
       height={size}
       style={{ flexShrink: 0 }}
     >
-      <rect x="3" y="3" width="90" height="90" rx="22" fill="#8FA88C" stroke="#474B46" stroke-width="5" />
+      <rect x="3" y="3" width="90" height="90" rx="22" fill="#8FA88C" stroke="#474B46" strokeWidth="5" />
       <rect x="29" y="21" width="5" height="5" fill="#E4D5B4" />
       <rect x="64" y="28" width="4" height="4" fill="#E4D5B4" />
       <rect x="58" y="16" width="3" height="3" fill="#E4D5B4" opacity=".7" />

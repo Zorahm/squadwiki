@@ -1,0 +1,11 @@
+{
+  "title": "Документация",
+  "description": "Правила, подключение и другая информация для игроков",
+  "root": true,
+  "icon": "BookOpen",
+  "pages": [
+    "index",
+    "getting-started",
+    "rules"
+  ]
+}

@@ -1,0 +1,49 @@
+---
+title: TPS
+description: What TPS is, how it's calculated, and the norm for SquadWorld
+icon: Gauge
+---
+
+**TPS (Ticks Per Second)** is the number of game ticks the server manages to process per second. Each tick is one "frame" of world simulation: mob movement, plant growth, redstone, fluid physics, and so on.
+
+## How it works
+
+- Minecraft aims to process **20 ticks per second** — this is the standard for any server, vanilla or modified.
+- Each tick has a budget of **50 ms**. If the server stays within that budget, TPS holds at 20.0.
+- If processing a tick takes longer than 50 ms, the server "falls behind" — the tick stretches out, and TPS starts to drop.
+
+<Callout type="info" title="Visualized">
+  20 TPS = 20 × 50 ms = 1000 ms (one second). If every tick consistently takes 50 ms, everything is perfect. The more that budget is exceeded, the lower the resulting TPS.
+</Callout>
+
+## The norm
+
+| TPS | What it means |
+|---|---|
+| 20.0 | Perfect, the server is fully keeping up |
+| 19.5–19.9 | Slight load, barely noticeable |
+| 18–19.5 | Minor stutters, noticeable to an attentive player |
+| 15–18 | Noticeable lag: mobs jitter, redstone and farms run with delay |
+| < 15 | Severe lag, uncomfortable to play |
+
+## What causes TPS drops
+
+- Too many entities (mobs, dropped items) in one place.
+- Large farms and redstone mechanisms without limiters.
+- Mass chunk generation — e.g. several players exploring the world quickly at the same time.
+- Mass auto-sorting through hoppers with a huge number of items.
+
+<Callout type="warn" title="Important to understand">
+  TPS is an averaged value over a time window (e.g. the last minute). It can hide short but sharp drops. For a precise picture, [MSPT](/en/docs/technical/mspt) is used instead.
+</Callout>
+
+## See also
+
+<Cards>
+  <Card title="MSPT" href="/en/docs/technical/mspt">
+    A more precise indicator of server load.
+  </Card>
+  <Card title="Performance" href="/en/docs/rules/performance">
+    The rules and limits that keep TPS stable.
+  </Card>
+</Cards>

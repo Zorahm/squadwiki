@@ -1,0 +1,11 @@
+{
+  "title": "Documentation",
+  "description": "Rules, connection info, and other information for players",
+  "root": true,
+  "icon": "BookOpen",
+  "pages": [
+    "index",
+    "getting-started",
+    "rules"
+  ]
+}

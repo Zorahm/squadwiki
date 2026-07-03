@@ -1,0 +1,44 @@
+---
+title: MSPT
+description: What MSPT is, how it differs from TPS, and the norm
+icon: Timer
+---
+
+**MSPT (Milliseconds Per Tick)** is how many milliseconds it actually takes to process one tick. It's a more sensitive and precise indicator than TPS.
+
+## How MSPT differs from TPS
+
+TPS is an averaged value with a **hard ceiling** — it can never exceed 20, even if the server is processing ticks well under the required 50 ms budget. Because of this, TPS is slow to "notice" growing load — it only starts dropping once the problem is already serious.
+
+MSPT shows the load directly, with no ceiling:
+
+- Processing a tick in **10 ms** and in **45 ms** — in both cases TPS would show exactly 20.0.
+- But 45 ms is already 90% of the tick's budget — the server is running on the edge, and any spike in load will drop TPS.
+
+<Callout type="info" title="Rule of thumb">
+  The norm is **no more than 50 ms per tick**. That's exactly the budget needed for a stable 20 TPS.
+</Callout>
+
+## The norm
+
+| MSPT | What it means |
+|---|---|
+| < 30 ms | Great headroom, the server is barely loaded |
+| 30–45 ms | Normal working load |
+| 45–50 ms | The server is close to the limit, brief TPS dips are possible |
+| > 50 ms | The tick doesn't fit its budget — TPS starts dropping |
+
+## Why this matters more than TPS for diagnostics
+
+If several players run heavy farms or lava casts at the same time, MSPT can spike to 80–100 ms for a couple of seconds, causing a noticeable stutter — while the average TPS over a minute might still read, say, 19.7, and not show the full picture. That's why the administration looks at MSPT, not just TPS, when tracking down lag.
+
+## See also
+
+<Cards>
+  <Card title="TPS" href="/en/docs/technical/tps">
+    The baseline indicator of server health.
+  </Card>
+  <Card title="Performance" href="/en/docs/rules/performance">
+    The rules and limits that keep MSPT stable.
+  </Card>
+</Cards>
