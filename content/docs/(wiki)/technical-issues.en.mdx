@@ -1,0 +1,51 @@
+---
+title: Technical issues
+description: What to do if you run into a technical issue and how to send logs to the technical admin
+icon: Wrench
+---
+
+If you run into a technical issue with the game or the server and can't solve it yourself — reach out to the technical admin. Describe the problem and attach your logs — without them it's almost impossible to figure out the cause.
+
+## How to reach out
+
+1. Describe the problem: what you were doing, when it happened, what you see on screen (a screenshot helps).
+2. Upload your game log to [mclo.gs](https://mclo.gs).
+3. Send the resulting link to the technical admin along with your description.
+
+<Callout type="warn" title="Logs — via mclo.gs only">
+  Don't send the log file directly in chat — upload it to **mclo.gs** and share the link instead. It's easier for the admin to read, and the file won't get lost.
+</Callout>
+
+## Where to find your logs
+
+You need the `latest.log` file — it's in your launcher's logs folder.
+
+### Official launcher
+
+Path: `%appdata%\.minecraft\logs\latest.log`
+
+Quick way: press `Win + R`, paste `%appdata%\.minecraft\logs` and hit Enter — this opens the logs folder.
+
+### Third-party launchers (TLauncher and similar)
+
+Usually the logs are in the same place: `%appdata%\.minecraft\logs\latest.log`, or inside the launcher's own folder if it uses a separate game directory (e.g. `%appdata%\.tlauncher\minecraft\logs\latest.log`).
+
+Most launchers also have a button like "Open game folder" or "Logs" that takes you straight to it.
+
+### Modrinth (Modrinth App)
+
+Path: `%appdata%\ModrinthApp\profiles\<profile name>\logs\latest.log`
+
+Or through the app: open the profile → **Logs** tab → pick the latest log and download it or upload it to mclo.gs directly.
+
+### MultiMC / Prism Launcher
+
+Path: `<MultiMC or Prism folder>\instances\<instance name>\.minecraft\logs\latest.log`
+
+Or through the launcher: select the instance → right-click → **View Instance Folder** (or **Folder**) → go into `logs`.
+
+In MultiMC/Prism you can also click **Copy Debug Log** right after a crash — this opens an extended log that can also be uploaded to mclo.gs.
+
+<Callout type="info" title="Can't find a log?">
+  If the `logs` folder is empty or there's no `latest.log`, try reproducing the issue again — a log is created every time the game launches.
+</Callout>
