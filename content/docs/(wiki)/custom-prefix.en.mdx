@@ -1,0 +1,37 @@
+---
+title: Custom prefix
+description: What MiniMessage can do and how to tell the admins what your prefix should look like
+icon: Sparkles
+---
+
+If you won a tournament, an event, or otherwise earned the right to a custom prefix — the administration sets it up using **MiniMessage**: a markup format that controls color, gradients, and text style.
+
+## What MiniMessage can do
+
+| Tag | What it does | Example |
+|---|---|---|
+| `<red>` / `<color:red>` | Colors text with a named color | `<red>Text</red>` |
+| `<#ff0000>` | Colors text with any HEX code | `<#ff0000>Text</#ff0000>` |
+| `<gradient:color1:color2>` | Gradient between two or more colors | `<gradient:#ff0000:#0000ff>Text</gradient>` |
+| `<rainbow>` | Rainbow, shimmering text | `<rainbow>Text</rainbow>` |
+| `<bold>` | Bold text | `<bold>Text</bold>` |
+| `<italic>` | Italic text | `<italic>Text</italic>` |
+| `<underlined>` | Underlined text | `<underlined>Text</underlined>` |
+| `<strikethrough>` | Strikethrough text | `<strikethrough>Text</strikethrough>` |
+| `<obfuscated>` | "Encrypted", flickering text | `<obfuscated>Text</obfuscated>` |
+
+Tags can be combined, for example: `<gradient:#ffcc00:#ff0000><bold>Legend</bold></gradient>`.
+
+<Callout type="info" title="Full tag list">
+  The table above covers the most commonly used tags. Full MiniMessage format documentation: [docs.advntr.dev/minimessage/format.html](https://docs.advntr.dev/minimessage/format.html).
+</Callout>
+
+## How to get your prefix
+
+1. Earn or win the right to a custom prefix — a tournament, an event, a contest, and so on.
+2. When an admin asks what your prefix should look like, send them a ready-made MiniMessage string (see the table above) — or just describe the color and style you want in words, and the admin will put the tag together for you.
+3. Keep it short and readable — it's shown before your name in chat and above your head.
+
+<Callout type="warn" title="Limitations">
+  The administration may reject or simplify a prefix if it's too long, unreadable (e.g. entirely wrapped in `<obfuscated>`), or resembles a staff/admin tag.
+</Callout>
